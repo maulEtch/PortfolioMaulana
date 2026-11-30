@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maulana Hairulloh — AI Web Builder</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-cream text-charcoal antialiased selection:bg-olive/20 selection:text-charcoal overflow-x-hidden">
+
+    <!-- ==========================================
+         1. MINIMAL STICKY NAVBAR
+    =========================================== -->
+    <header id="navbar" class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-charcoal/10 transition-all">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Name -->
+                <a href="#home" class="flex items-center gap-2.5 group">
+                    <span class="w-9 h-9 rounded-xl bg-olive text-cream font-heading font-bold text-sm flex items-center justify-center tracking-tight group-hover:bg-olive-hover transition-colors">
+                        MH
+                    </span>
+                    <span class="font-heading font-bold text-lg text-charcoal tracking-tight">
+                        Portfolio - Maulana Hairulloh
+                    </span>
+                </a>
+
+                <!-- Desktop Anchor Links & CTA -->
+                <div class="hidden md:flex items-center gap-8">
+                    <nav class="flex items-center gap-7 text-sm font-medium text-slate">
+                        <a href="#tentang" class="hover:text-charcoal transition-colors">Tentang</a>
+                        <a href="#karya" class="hover:text-charcoal transition-colors">Karya</a>
+                    </nav>
+                    <a href="#kontak" class="px-5 py-2.5 rounded-xl bg-olive text-cream text-sm font-heading font-semibold hover:bg-olive-hover transition-colors">
+                        Hubungi Saya
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-xl bg-beige text-charcoal hover:bg-olive-soft transition-colors">
+                    <i id="mobile-menu-icon" class="fa-solid fa-bars text-base"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Responsive Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream border-b border-charcoal/10 px-4 pt-2 pb-5 space-y-1.5">
+            <a href="#tentang" class="mobile-link block px-4 py-3 rounded-xl text-sm font-medium text-charcoal hover:bg-beige">Tentang</a>
+            <a href="#karya" class="mobile-link block px-4 py-3 rounded-xl text-sm font-medium text-charcoal hover:bg-beige">Karya</a>
+            <div class="pt-2">
+                <a href="#kontak" class="mobile-link block w-full text-center px-5 py-3 rounded-xl bg-olive text-cream text-sm font-heading font-semibold">
+                    Hubungi Saya
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==========================================
+             2. HERO SECTION (TWO-COLUMN EDITORIAL)
+        =========================================== -->
+        <section id="home" class="py-16 sm:py-24 lg:py-28">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+
+                    <!-- Left Column: Intro & CTAs -->
+                    <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-olive-soft border border-olive/20 text-olive text-xs font-medium">
+                            <span class="w-2 h-2 rounded-full bg-olive animate-pulse"></span>
+                            <span>Tersedia untuk Proyek Web &amp; AI</span>
+                        </div>
+
+                        <h1 class="font-heading text-4xl sm:text-5xl lg:text-[3.25rem] font-extrabold text-charcoal tracking-tight leading-[1.15]">
+                            Halo, saya <span class="text-olive">Maulana Hairulloh</span> — AI Web Builder.
+                        </h1>
+
+                        <p class="text-slate text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0">
+                            Saya membantu mengubah ide menjadi website modern dan aplikasi web berbasis kecerdasan buatan yang cepat, rapi, dan siap digunakan untuk kebutuhan personal maupun bisnis.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+                            <a href="#karya" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-olive text-cream font-heading font-semibold text-sm hover:bg-olive-hover transition-colors text-center">
+                                Lihat Karya
+                            </a>
+                            <a href="#kontak" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-beige text-charcoal border border-charcoal/10 font-heading font-semibold text-sm hover:border-olive/40 hover:bg-olive-soft/60 transition-colors text-center">
+                                Mulai Diskusi
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Framed Portrait Photo -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="w-full max-w-[350px] sm:max-w-[380px] bg-beige p-3.5 rounded-3xl border border-charcoal/10 shadow-lg">
+                            <div class="relative overflow-hidden rounded-2xl aspect-[3/4] bg-cream">
+                                <img
+                                    src="maul.jpg"
+                                    alt="Maulana Hairulloh - AI Web Builder"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/600x800/F2EFE9/4A553B?text=Maulana+Hairulloh';"
+                                    class="w-full h-full object-cover object-center"
+                                />
+                            </div>
+                            <div class="mt-3.5 px-3 py-2.5 rounded-xl bg-cream border border-charcoal/5 flex items-center justify-between">
+                                <div>
+                                    <p class="font-heading font-bold text-sm text-charcoal">Maulana Hairulloh</p>
+                                    <p class="text-xs text-slate">AI Web Builder • Indonesia</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             3. TENTANG & FOKUS UTAMA (3-CARD GRID)
+        =========================================== -->
+        <section id="tentang" class="py-20 sm:py-24 bg-beige/60 border-y border-charcoal/10">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12 space-y-3">
+                    <span class="text-xs font-heading font-semibold uppercase tracking-widest text-olive">Tentang &amp; Fokus Utama</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-bold text-charcoal tracking-tight">
+                        Solusi Web &amp; AI yang Sederhana dan Tepat Guna
+                    </h2>
+                    <p class="text-slate text-base leading-relaxed">
+                        Saya percaya teknologi AI terbaik adalah yang terasa alami saat dipakai. Fokus saya adalah membangun antarmuka yang bersih dengan fitur cerdas di balik layar.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-cream p-7 rounded-2xl border border-charcoal/10 card-subtle space-y-4">
+                        <div class="w-11 h-11 rounded-xl bg-olive-soft text-olive flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-window-maximize"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-charcoal">
+                            Website &amp; Landing Page Modern
+                        </h3>
+                        <p class="text-slate text-sm leading-relaxed">
+                            Merancang tampilan web profil, portofolio, maupun halaman produk yang responsif di semua perangkat, ringan diakses, dan nyaman dibaca.
+                        </p>
+                    </div>
+
+                    <div class="bg-cream p-7 rounded-2xl border border-charcoal/10 card-subtle space-y-4">
+                        <div class="w-11 h-11 rounded-xl bg-olive-soft text-olive flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-charcoal">
+                            Aplikasi Web Berbasis AI
+                        </h3>
+                        <p class="text-slate text-sm leading-relaxed">
+                            Mengintegrasikan asisten chatbot cerdas, otomasi tugas berulang, serta koneksi API AI ke dalam alur kerja situs web Anda.
+                        </p>
+                    </div>
+
+                    <div class="bg-cream p-7 rounded-2xl border border-charcoal/10 card-subtle space-y-4">
+                        <div class="w-11 h-11 rounded-xl bg-olive-soft text-olive flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-charcoal">
+                            Prototipe Cepat &amp; UI Minimalis
+                        </h3>
+                        <p class="text-slate text-sm leading-relaxed">
+                            Mewujudkan konsep aplikasi menjadi prototipe interaktif dalam waktu singkat agar ide Anda bisa segera diuji dan dikembangkan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             4. KARYA PILIHAN (SELECTED WORKS 2x2 GRID)
+        =========================================== -->
+        <section id="karya" class="py-20 sm:py-24">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                    <div class="space-y-2.5">
+                        <span class="text-xs font-heading font-semibold uppercase tracking-widest text-olive">Portofolio</span>
+                        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-charcoal tracking-tight">
+                            Karya Pilihan
+                        </h2>
+                        <p class="text-slate text-sm sm:text-base max-w-lg">
+                            Beberapa proyek aplikasi web dan integrasi AI yang telah dibangun. Klik kartu untuk melihat ringkasan fitur.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2" id="filter-container">
+                        <button type="button" data-filter="all" class="filter-pill active px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-olive text-cream transition-colors">
+                            Semua
+                        </button>
+                        <button type="button" data-filter="ai-web" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-beige text-charcoal hover:bg-olive-soft transition-colors">
+                            AI Web App
+                        </button>
+                        <button type="button" data-filter="web-ui" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-beige text-charcoal hover:bg-olive-soft transition-colors">
+                            Website &amp; UI
+                        </button>
+                    </div>
+                </div>
+
+                <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Diisi otomatis oleh js/app.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             5. KONTAK & FOOTER
+        =========================================== -->
+        <section id="kontak" class="py-20 sm:py-24 bg-beige/60 border-t border-charcoal/10">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+                    <div class="lg:col-span-5 space-y-6">
+                        <div class="space-y-3">
+                            <span class="text-xs font-heading font-semibold uppercase tracking-widest text-olive">Kontak</span>
+                            <h2 class="font-heading text-3xl sm:text-4xl font-bold text-charcoal tracking-tight">
+                                Mari Bekerja Sama
+                            </h2>
+                            <p class="text-slate text-base leading-relaxed">
+                                Tertarik membuat website atau mengintegrasikan fitur AI ke dalam proyek Anda? Silakan kirim pesan atau hubungi saya melalui kanal berikut.
+                            </p>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3 pt-1">
+                            <a href="https://wa.me/6285882260285" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-cream border border-charcoal/10 card-subtle">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-xl bg-olive-soft text-olive flex items-center justify-center">
+                                        <i class="fa-brands fa-whatsapp"></i>
+                                    </span>
+                                    <div>
+                                        <p class="text-sm font-heading font-semibold text-charcoal">Whatsapp</p>
+                                        <p class="text-xs text-slate">+62 085882260285</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate"></i>
+                            </a>
+
+                            <a href="mailto:lanahairulloh12@gmail.com" class="flex items-center justify-between p-4 rounded-2xl bg-cream border border-charcoal/10 card-subtle">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-xl bg-olive-soft text-olive flex items-center justify-center">
+                                        <i class="fa-solid fa-envelope"></i>
+                                    </span>
+                                    <div>
+                                        <p class="text-sm font-heading font-semibold text-charcoal">Email</p>
+                                        <p class="text-xs text-slate">lanahairulloh12@gmail.com</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate"></i>
+                            </a>
+
+                            <a href="https://github.com/maulEtch" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-cream border border-charcoal/10 card-subtle">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-xl bg-olive-soft text-olive flex items-center justify-center">
+                                        <i class="fa-brands fa-github"></i>
+                                    </span>
+                                    <div>
+                                        <p class="text-sm font-heading font-semibold text-charcoal">GitHub</p>
+                                        <p class="text-xs text-slate">github.com/maulEtch</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate"></i>
+                            </a>
+
+                            <a href="https://instagram.com/lna.etch" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-cream border border-charcoal/10 card-subtle">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-xl bg-olive-soft text-olive flex items-center justify-center">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </span>
+                                    <div>
+                                        <p class="text-sm font-heading font-semibold text-charcoal">Instagram</p>
+                                        <p class="text-xs text-slate">@lna.etch</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7">
+                        <form id="contact-form" class="bg-cream p-6 sm:p-8 rounded-3xl border border-charcoal/10 shadow-sm space-y-5">
+                            <div>
+                                <h3 class="font-heading font-bold text-xl text-charcoal">Kirim Pesan</h3>
+                                <p class="text-xs sm:text-sm text-slate mt-1">Ceritakan singkat kebutuhan website atau ide aplikasi Anda.</p>
+                            </div>
+
+                            <div class="space-y-4">
+                                <div>
+                                    <label for="name" class="block text-xs font-medium text-charcoal mb-1.5">Nama</label>
+                                    <input type="text" id="name" required placeholder="Masukkan nama Anda" class="w-full px-4 py-3 rounded-xl bg-cream border border-charcoal/15 text-sm text-charcoal placeholder-slate/60 focus:outline-none focus:border-olive transition-colors">
+                                </div>
+
+                                <div>
+                                    <label for="email" class="block text-xs font-medium text-charcoal mb-1.5">Email</label>
+                                    <input type="email" id="email" required placeholder="nama@email.com" class="w-full px-4 py-3 rounded-xl bg-cream border border-charcoal/15 text-sm text-charcoal placeholder-slate/60 focus:outline-none focus:border-olive transition-colors">
+                                </div>
+
+                                <div>
+                                    <label for="message" class="block text-xs font-medium text-charcoal mb-1.5">Pesan</label>
+                                    <textarea id="message" rows="4" required placeholder="Tuliskan detail proyek atau pertanyaan Anda..." class="w-full px-4 py-3 rounded-xl bg-cream border border-charcoal/15 text-sm text-charcoal placeholder-slate/60 focus:outline-none focus:border-olive transition-colors resize-none"></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-olive text-cream font-heading font-semibold text-sm hover:bg-olive-hover transition-colors flex items-center justify-center gap-2">
+                                <span>Kirim Pesan</span>
+                                <i class="fa-solid fa-paper-plane text-xs"></i>
+                            </button>
+
+                            <div id="form-success" class="hidden p-4 rounded-xl bg-olive-soft border border-olive/30 text-charcoal text-sm flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-olive text-base mt-0.5"></i>
+                                <div>
+                                    <p class="font-heading font-semibold">Terima kasih! Pesan Anda telah terkirim.</p>
+                                    <p id="form-success-text" class="text-xs text-slate mt-0.5">Maulana Hairulloh akan segera membalas pesan Anda.</p>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="bg-cream border-t border-charcoal/10 py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate">
+            <p>&copy; <span id="year">2026</span> <span class="font-semibold text-charcoal">Maulana Hairulloh</span>. Hak cipta dilindungi.</p>
+            <p>AI Web Builder • Dibuat dengan kesederhanaan.</p>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         PROJECT DETAIL MODAL POPUP
+    =========================================== -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/50 backdrop-blur-xs overflow-y-auto">
+        <div class="bg-cream border border-charcoal/15 rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative my-auto">
+            <button id="close-modal" aria-label="Tutup" class="absolute top-5 right-5 z-10 w-9 h-9 rounded-xl bg-beige text-charcoal hover:bg-olive-soft flex items-center justify-center transition-colors cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="modal-content" class="space-y-5">
+                <!-- Diisi otomatis oleh js/app.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/works.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
