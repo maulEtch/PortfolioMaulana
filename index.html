@@ -4,20 +4,58 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Maulana Hairulloh — AI Web Builder</title>
-
+    
     <!-- Google Fonts: Plus Jakarta Sans & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-
+    
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
+    
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter"', 'sans-serif'],
+                        heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        cream: '#FAF9F6',
+                        beige: '#F2EFE9',
+                        charcoal: '#1C1B19',
+                        slate: '#68645E',
+                        olive: {
+                            DEFAULT: '#4A553B',
+                            hover: '#3A432E',
+                            soft: '#E7EAE2'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        body {
+            background-color: #FAF9F6;
+            color: #1C1B19;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .card-subtle {
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .card-subtle:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 30px -12px rgba(28, 27, 25, 0.08);
+            border-color: rgba(74, 85, 59, 0.35);
+        }
+    </style>
 </head>
 <body class="bg-cream text-charcoal antialiased selection:bg-olive/20 selection:text-charcoal overflow-x-hidden">
 
@@ -74,22 +112,26 @@
         <section id="home" class="py-16 sm:py-24 lg:py-28">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-
+                    
                     <!-- Left Column: Intro & CTAs -->
                     <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                        <!-- Status Badge -->
                         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-olive-soft border border-olive/20 text-olive text-xs font-medium">
                             <span class="w-2 h-2 rounded-full bg-olive animate-pulse"></span>
                             <span>Tersedia untuk Proyek Web &amp; AI</span>
                         </div>
 
+                        <!-- Crisp Headline -->
                         <h1 class="font-heading text-4xl sm:text-5xl lg:text-[3.25rem] font-extrabold text-charcoal tracking-tight leading-[1.15]">
                             Halo, saya <span class="text-olive">Maulana Hairulloh</span> — AI Web Builder.
                         </h1>
 
+                        <!-- Short Concise Bio -->
                         <p class="text-slate text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0">
                             Saya membantu mengubah ide menjadi website modern dan aplikasi web berbasis kecerdasan buatan yang cepat, rapi, dan siap digunakan untuk kebutuhan personal maupun bisnis.
                         </p>
 
+                        <!-- Two Clean CTA Buttons -->
                         <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
                             <a href="#karya" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-olive text-cream font-heading font-semibold text-sm hover:bg-olive-hover transition-colors text-center">
                                 Lihat Karya
@@ -104,13 +146,14 @@
                     <div class="lg:col-span-5 flex justify-center">
                         <div class="w-full max-w-[350px] sm:max-w-[380px] bg-beige p-3.5 rounded-3xl border border-charcoal/10 shadow-lg">
                             <div class="relative overflow-hidden rounded-2xl aspect-[3/4] bg-cream">
-                                <img
-                                    src="maul.jpg"
+                                <img 
+                                    src="maul.jpg" 
                                     alt="Maulana Hairulloh - AI Web Builder"
                                     onerror="this.onerror=null; this.src='https://placehold.co/600x800/F2EFE9/4A553B?text=Maulana+Hairulloh';"
                                     class="w-full h-full object-cover object-center"
                                 />
                             </div>
+                            <!-- Subtle Caption Card -->
                             <div class="mt-3.5 px-3 py-2.5 rounded-xl bg-cream border border-charcoal/5 flex items-center justify-between">
                                 <div>
                                     <p class="font-heading font-bold text-sm text-charcoal">Maulana Hairulloh</p>
@@ -139,7 +182,9 @@
                     </p>
                 </div>
 
+                <!-- 3-Card Minimalist Grid -->
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Card 1 -->
                     <div class="bg-cream p-7 rounded-2xl border border-charcoal/10 card-subtle space-y-4">
                         <div class="w-11 h-11 rounded-xl bg-olive-soft text-olive flex items-center justify-center text-lg">
                             <i class="fa-solid fa-window-maximize"></i>
@@ -152,6 +197,7 @@
                         </p>
                     </div>
 
+                    <!-- Card 2 -->
                     <div class="bg-cream p-7 rounded-2xl border border-charcoal/10 card-subtle space-y-4">
                         <div class="w-11 h-11 rounded-xl bg-olive-soft text-olive flex items-center justify-center text-lg">
                             <i class="fa-solid fa-robot"></i>
@@ -164,6 +210,7 @@
                         </p>
                     </div>
 
+                    <!-- Card 3 -->
                     <div class="bg-cream p-7 rounded-2xl border border-charcoal/10 card-subtle space-y-4">
                         <div class="w-11 h-11 rounded-xl bg-olive-soft text-olive flex items-center justify-center text-lg">
                             <i class="fa-solid fa-wand-magic-sparkles"></i>
@@ -184,7 +231,8 @@
         =========================================== -->
         <section id="karya" class="py-20 sm:py-24">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-
+                
+                <!-- Header & Filter Pills -->
                 <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
                     <div class="space-y-2.5">
                         <span class="text-xs font-heading font-semibold uppercase tracking-widest text-olive">Portofolio</span>
@@ -196,6 +244,7 @@
                         </p>
                     </div>
 
+                    <!-- Simple Category Filter Pills -->
                     <div class="flex flex-wrap gap-2" id="filter-container">
                         <button type="button" data-filter="all" class="filter-pill active px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-olive text-cream transition-colors">
                             Semua
@@ -209,8 +258,9 @@
                     </div>
                 </div>
 
+                <!-- 2x2 Projects Grid -->
                 <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <!-- Diisi otomatis oleh js/app.js -->
+                    <!-- Injected via JS -->
                 </div>
             </div>
         </section>
@@ -221,7 +271,8 @@
         <section id="kontak" class="py-20 sm:py-24 bg-beige/60 border-t border-charcoal/10">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-
+                    
+                    <!-- Left: Contact Intro & Social Links -->
                     <div class="lg:col-span-5 space-y-6">
                         <div class="space-y-3">
                             <span class="text-xs font-heading font-semibold uppercase tracking-widest text-olive">Kontak</span>
@@ -233,11 +284,12 @@
                             </p>
                         </div>
 
+                        <!-- Direct Social Links -->
                         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3 pt-1">
                             <a href="https://wa.me/6285882260285" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-cream border border-charcoal/10 card-subtle">
                                 <div class="flex items-center gap-3">
                                     <span class="w-9 h-9 rounded-xl bg-olive-soft text-olive flex items-center justify-center">
-                                        <i class="fa-brands fa-whatsapp"></i>
+                                       <i class="fa-brands fa-whatsapp"></i>
                                     </span>
                                     <div>
                                         <p class="text-sm font-heading font-semibold text-charcoal">Whatsapp</p>
@@ -247,7 +299,7 @@
                                 <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate"></i>
                             </a>
 
-                            <a href="mailto:lanahairulloh12@gmail.com" class="flex items-center justify-between p-4 rounded-2xl bg-cream border border-charcoal/10 card-subtle">
+                            <a href="mailto:halo@maulanahairulloh.id" class="flex items-center justify-between p-4 rounded-2xl bg-cream border border-charcoal/10 card-subtle">
                                 <div class="flex items-center gap-3">
                                     <span class="w-9 h-9 rounded-xl bg-olive-soft text-olive flex items-center justify-center">
                                         <i class="fa-solid fa-envelope"></i>
@@ -260,7 +312,7 @@
                                 <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate"></i>
                             </a>
 
-                            <a href="https://github.com/maulEtch" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-cream border border-charcoal/10 card-subtle">
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-cream border border-charcoal/10 card-subtle">
                                 <div class="flex items-center gap-3">
                                     <span class="w-9 h-9 rounded-xl bg-olive-soft text-olive flex items-center justify-center">
                                         <i class="fa-brands fa-github"></i>
@@ -273,7 +325,7 @@
                                 <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate"></i>
                             </a>
 
-                            <a href="https://instagram.com/lna.etch" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-cream border border-charcoal/10 card-subtle">
+                            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-cream border border-charcoal/10 card-subtle">
                                 <div class="flex items-center gap-3">
                                     <span class="w-9 h-9 rounded-xl bg-olive-soft text-olive flex items-center justify-center">
                                         <i class="fa-brands fa-instagram"></i>
@@ -288,6 +340,7 @@
                         </div>
                     </div>
 
+                    <!-- Right: Simple Contact Form -->
                     <div class="lg:col-span-7">
                         <form id="contact-form" class="bg-cream p-6 sm:p-8 rounded-3xl border border-charcoal/10 shadow-sm space-y-5">
                             <div>
@@ -317,6 +370,7 @@
                                 <i class="fa-solid fa-paper-plane text-xs"></i>
                             </button>
 
+                            <!-- Instant In-Page Confirmation Message -->
                             <div id="form-success" class="hidden p-4 rounded-xl bg-olive-soft border border-olive/30 text-charcoal text-sm flex items-start gap-3">
                                 <i class="fa-solid fa-circle-check text-olive text-base mt-0.5"></i>
                                 <div>
@@ -349,13 +403,280 @@
                 <i class="fa-solid fa-xmark"></i>
             </button>
             <div id="modal-content" class="space-y-5">
-                <!-- Diisi otomatis oleh js/app.js -->
+                <!-- Populated by JS -->
             </div>
         </div>
     </div>
 
-    <!-- Scripts -->
-    <script src="js/works.js"></script>
-    <script src="js/app.js"></script>
+    <!-- ==========================================
+         JAVASCRIPT INTERACTIVITY
+    =========================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            // Mobile Menu Toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileIcon = document.getElementById('mobile-menu-icon');
+
+            mobileBtn.addEventListener('click', () => {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                mobileMenu.classList.toggle('hidden', !isHidden);
+                mobileIcon.classList.toggle('fa-bars', !isHidden);
+                mobileIcon.classList.toggle('fa-xmark', isHidden);
+            });
+
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    mobileIcon.classList.add('fa-bars');
+                    mobileIcon.classList.remove('fa-xmark');
+                });
+            });
+
+            // Selected Works Data (Foto ditambahkan khusus pada AI Customer Web Wedding)
+            const works = [
+                {
+                    title: 'AI Customer Web Wedding',
+                    category: 'ai-web',
+                    categoryName: 'AI Web App',
+                    icon: 'fa-comments',
+                    coverImage: 'wedding-preview.jpg',
+                    fallbackImage: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80',
+                    gallery: [
+                        {
+                            src: 'coverWed.png',
+                            fallback: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80',
+                            caption: 'Cover Undangan & Personalisasi Tamu'
+                        },
+                        {
+                            src: 'jepretMoments.png',
+                            fallback: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80',
+                            caption: 'Capture The Moments (Photo Booth Kamera)'
+                        },
+                        {
+                            src: 'RsvpMoments.png',
+                            fallback: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80',
+                            caption: 'RSVP & Rekap Statistik Kehadiran'
+                        }
+                    ],
+                    summary: 'Website undangan pernikahan interaktif lengkap dengan sapaan tamu otomatis, musik latar, photo booth kamera, dan sistem RSVP.',
+                    features: [
+                        'Nama tamu otomatis tampil dan mengisi form lewat link khusus',
+                        'Jepret kamera atau unggah foto berbingkai emas lalu unduh',
+                        'Konfirmasi kehadiran dengan rekap tamu dan daftar doa otomatis'
+                    ],
+                    demoNote: 'Undangan digital tanpa backend dengan otomatisasi sapaan tamu, rekap RSVP, dan foto momen.'
+                },
+                {
+                    title: 'AI Document Summarizer',
+                    category: 'ai-web',
+                    categoryName: 'AI Web App',
+                    icon: 'fa-file-lines',
+                    summary: 'Alat bantu web untuk merangkum dokumen panjang dan catatan rapat menjadi poin-poin inti yang mudah dipahami.',
+                    features: [
+                        'Ekstraksi poin penting dan daftar tindak lanjut (action items)',
+                        'Tampilan baca dua kolom yang rapi dan bebas gangguan',
+                        'Dukungan ringkasan dalam Bahasa Indonesia & Inggris'
+                    ],
+                    demoNote: 'Mempercepat proses peninjauan laporan panjang menjadi ringkasan padat dalam satu layar.'
+                }
+            ];
+
+            const grid = document.getElementById('projects-grid');
+            const filterPills = document.querySelectorAll('.filter-pill');
+            const modal = document.getElementById('project-modal');
+            const modalContent = document.getElementById('modal-content');
+            const closeModal = document.getElementById('close-modal');
+
+            function renderWorks(filter = 'all') {
+                grid.innerHTML = '';
+                const filtered = filter === 'all' ? works : works.filter(w => w.category === filter);
+
+                filtered.forEach(item => {
+                    const card = document.createElement('article');
+                    const hasPhoto = Boolean(item.coverImage);
+
+                    card.className = 'group bg-beige/55 hover:bg-cream rounded-2xl border border-charcoal/10 card-subtle cursor-pointer overflow-hidden flex flex-col justify-between';
+
+                    const photoBlockHtml = hasPhoto ? `
+                     
+                    ` : '';
+
+                    card.innerHTML = `
+                        ${photoBlockHtml}
+                        <div class="p-7 flex-1 flex flex-col justify-between gap-6">
+                            <div class="space-y-3.5">
+                                <div class="flex items-center justify-between">
+                                    <span class="px-3 py-1 rounded-full bg-olive-soft text-olive text-xs font-medium">
+                                        ${item.categoryName}
+                                    </span>
+                                    <span class="w-9 h-9 rounded-xl bg-cream border border-charcoal/10 text-olive flex items-center justify-center text-sm">
+                                        <i class="fa-solid ${item.icon}"></i>
+                                    </span>
+                                </div>
+                                <h3 class="font-heading font-bold text-xl text-charcoal">
+                                    ${item.title}
+                                </h3>
+                                <p class="text-slate text-sm leading-relaxed">
+                                    ${item.summary}
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t border-charcoal/10 flex items-center justify-between text-xs font-heading font-semibold text-olive">
+                                <span>Lihat Ringkasan Proyek</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    `;
+
+                    card.addEventListener('click', () => {
+                        let modalPhotoHtml = '';
+                        if (hasPhoto) {
+                            const galleryList = item.gallery && item.gallery.length
+                                ? item.gallery
+                                : [{ src: item.coverImage, fallback: item.fallbackImage, caption: item.title }];
+                            const firstPhoto = galleryList[0];
+
+                            const thumbsHtml = galleryList.length > 1 ? `
+                                <div class="flex items-center gap-2 overflow-x-auto pt-1">
+                                    ${galleryList.map((g, idx) => `
+                                        <button type="button"
+                                                data-src="${g.src}"
+                                                data-fallback="${g.fallback}"
+                                                data-caption="${g.caption}"
+                                                class="wedding-thumb shrink-0 w-20 h-14 rounded-xl overflow-hidden border-2 ${idx === 0 ? 'border-olive' : 'border-transparent opacity-70 hover:opacity-100'} transition-all cursor-pointer">
+                                            <img src="${g.src}" onerror="this.onerror=null; this.src='${g.fallback}';" alt="Foto ${idx + 1}" class="w-full h-full object-cover">
+                                        </button>
+                                    `).join('')}
+                                </div>
+                            ` : '';
+
+                            modalPhotoHtml = `
+                                <div class="space-y-2">
+                                    <div class="relative aspect-[16/9] w-full rounded-2xl overflow-hidden bg-beige border border-charcoal/10">
+                                        <img id="wedding-modal-img"
+                                             src="${firstPhoto.src}"
+                                             onerror="this.onerror=null; this.src='${firstPhoto.fallback}';"
+                                             alt="${item.title}"
+                                             class="w-full h-full object-cover transition-all duration-300">
+                                        <span id="wedding-modal-caption" class="absolute bottom-2.5 left-2.5 px-3 py-1 rounded-lg bg-charcoal/80 text-cream text-[11px] backdrop-blur-xs">
+                                            ${firstPhoto.caption}
+                                        </span>
+                                    </div>
+                                    ${thumbsHtml}
+                                </div>
+                            `;
+                        }
+
+                        modalContent.innerHTML = `
+                            <div class="pr-8 space-y-2">
+                                <span class="inline-block px-3 py-1 rounded-full bg-olive-soft text-olive text-xs font-medium">
+                                    ${item.categoryName}
+                                </span>
+                                <h3 class="font-heading font-bold text-2xl text-charcoal">${item.title}</h3>
+                            </div>
+                            ${modalPhotoHtml}
+                            <p class="text-slate text-sm leading-relaxed">${item.summary}</p>
+                            <div class="p-4 rounded-2xl bg-beige/70 border border-charcoal/10 space-y-2.5">
+                                <p class="font-heading font-semibold text-xs uppercase tracking-wider text-charcoal">Fitur Utama</p>
+                                <ul class="space-y-2 text-sm text-charcoal">
+                                    ${item.features.map(f => `
+                                        <li class="flex items-start gap-2.5">
+                                            <i class="fa-solid fa-check text-olive text-xs mt-1"></i>
+                                            <span>${f}</span>
+                                        </li>
+                                    `).join('')}
+                                </ul>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-olive-soft/70 border border-olive/20 text-xs sm:text-sm text-charcoal">
+                                <strong class="font-heading">Ringkasan Hasil:</strong> ${item.demoNote}
+                            </div>
+                            <div class="pt-2 flex justify-end">
+                                <a href="#kontak" id="modal-cta" class="px-5 py-2.5 rounded-xl bg-olive text-cream font-heading font-semibold text-xs sm:text-sm hover:bg-olive-hover transition-colors">
+                                    Tanyakan Proyek Serupa
+                                </a>
+                            </div>
+                        `;
+
+                        if (hasPhoto) {
+                            const mainImg = document.getElementById('wedding-modal-img');
+                            const mainCaption = document.getElementById('wedding-modal-caption');
+                            document.querySelectorAll('.wedding-thumb').forEach(btn => {
+                                btn.addEventListener('click', () => {
+                                    mainImg.onerror = function() {
+                                        this.onerror = null;
+                                        this.src = btn.dataset.fallback;
+                                    };
+                                    mainImg.src = btn.dataset.src;
+                                    mainCaption.textContent = btn.dataset.caption;
+
+                                    document.querySelectorAll('.wedding-thumb').forEach(t => {
+                                        t.classList.remove('border-olive');
+                                        t.classList.add('border-transparent', 'opacity-70');
+                                    });
+                                    btn.classList.add('border-olive');
+                                    btn.classList.remove('border-transparent', 'opacity-70');
+                                });
+                            });
+                        }
+
+                        modal.classList.remove('hidden');
+                        modal.classList.add('flex');
+
+                        document.getElementById('modal-cta').addEventListener('click', () => {
+                            modal.classList.add('hidden');
+                            modal.classList.remove('flex');
+                        });
+                    });
+
+                    grid.appendChild(card);
+                });
+            }
+
+            renderWorks('all');
+
+            filterPills.forEach(pill => {
+                pill.addEventListener('click', () => {
+                    filterPills.forEach(p => {
+                        p.classList.remove('active', 'bg-olive', 'text-cream');
+                        p.classList.add('bg-beige', 'text-charcoal');
+                    });
+                    pill.classList.add('active', 'bg-olive', 'text-cream');
+                    pill.classList.remove('bg-beige', 'text-charcoal');
+                    renderWorks(pill.dataset.filter);
+                });
+            });
+
+            closeModal.addEventListener('click', () => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            });
+
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                }
+            });
+
+            // Contact Form In-Page Confirmation
+            const contactForm = document.getElementById('contact-form');
+            const formSuccess = document.getElementById('form-success');
+            const formSuccessText = document.getElementById('form-success-text');
+
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const senderName = document.getElementById('name').value.trim();
+                formSuccessText.textContent = `Halo ${senderName}, pesan Anda sudah diterima. Maulana Hairulloh akan segera menghubungi Anda.`;
+                formSuccess.classList.remove('hidden');
+                contactForm.reset();
+
+                setTimeout(() => {
+                    formSuccess.classList.add('hidden');
+                }, 6000);
+            });
+        });
+    </script>
 </body>
 </html>
