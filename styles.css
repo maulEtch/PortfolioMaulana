@@ -1,18 +1,1 @@
-body {
-    background-color: #FAF9F6;
-    color: #1C1B19;
-}
 
-h1, h2, h3, h4, .font-heading {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-}
-
-.card-subtle {
-    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-}
-
-.card-subtle:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 14px 30px -12px rgba(28, 27, 25, 0.08);
-    border-color: rgba(74, 85, 59, 0.35);
-}
